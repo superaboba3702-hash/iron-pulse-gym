@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON PULSE — Тренажерный зал</title>
+    <link rel="stylesheet" href="style.css"> 
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+        <img src="img/logo.png" alt="Логотип IRON PULSE">
+        <span class="logo-text">IRON <span>PULSE</span></span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#section1">О нас</a></li>
+            <li><a href="#section2">Направления</a></li>
+            <li><a href="#pricing">Абонементы</a></li>
+            <li><a href="#section3">Записаться</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <div class="hero-banner">
+      <h1 class="site-title">Тренажерный зал IRON PULSE</h1>
+      <p class="site-subtitle">Твоя сила начинается здесь. Первая тренировка с тренером — бесплатно!</p>
+  </div>
+
+  <!-- Слайдер -->
+  <div class="slider-container">
+      <div class="slider">
+        <img src="img/1.jpg" alt="Общий вид тренажерного зала" onclick="openFullscreenImage(this)">
+        <img src="img/2.jpg" alt="Зона силовых тренажеров" onclick="openFullscreenImage(this)">
+        <img src="img/3.jpg" alt="Кардио-зона" onclick="openFullscreenImage(this)">
+        <img src="img/4.jpg" alt="Групповой сайклинг" onclick="openFullscreenImage(this)">
+      </div>
+      <button class="prev-button" aria-label="Предыдущий слайд">&lt;</button>
+      <button class="next-button" aria-label="Следующий слайд">&gt;</button>  
+  </div>
+
+  <!-- О нас -->
+  <section id="section1">
+    <div class="text_o_nas">
+      <h2>О клубе IRON PULSE</h2>
+      <p>IRON PULSE — это современное фитнес-пространство площадью более 1000 кв. метров, созданное для тех, кто ценит результат, комфорт и атмосферу настоящего спорта.</p>
+      <p>Команда сертифицированных тренеров поможет вам построить тело мечты, укрепить здоровье и полюбить активный образ жизни независимо от вашего текущего уровня подготовки.</p>
+      
+      <div class="stats-grid">
+          <div class="stat-item">
+              <span class="stat-number">120+</span>
+              <span class="stat-label">современных тренажеров</span>
+          </div>
+          <div class="stat-item">
+              <span class="stat-number">15</span>
+              <span class="stat-label">опытных тренеров</span>
+          </div>
+          <div class="stat-item">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">режим работы клуба</span>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Направления (5 карточек) -->
+  <section id="section2">
+    <h2 class="section-heading">Наши направления</h2>
+    <div class="column-container">
+      <div class="column">
+          <h3>Тренажерный зал</h3>
+          <img src="img/5.jpg" class="pic" alt="Тренажерный зал" onclick="openFullscreenImage(this)">
+          <p>Просторная зона силовых тренажеров и свободных весов. Современное оборудование позволяет безопасно проработать каждую группу мышц.</p>
+      </div>
+      <div class="column">
+          <h3>Персональный тренинг</h3>
+          <img src="img/6.jpg" class="pic" alt="Персональный тренинг" onclick="openFullscreenImage(this)">
+          <p>Индивидуальные занятия с наставником. Составим программу тренировок и план питания под ваши цели: похудение или набор массы.</p>
+      </div>
+      <div class="column">
+          <h3>Функциональный кроссфит</h3>
+          <img src="img/7.jpg" class="pic" alt="Кроссфит" onclick="openFullscreenImage(this)">
+          <p>Высокоинтенсивные тренировки на кольцах, турниках и со свободными весами. Отличный способ развить силу, ловкость и выносливость.</p>
+      </div>
+    </div>
+
+    <div class="column-container centered-row">
+      <div class="column">
+          <h3>Кардио и сайклинг</h3>
+          <img src="img/8.jpg" class="pic" alt="Кардио-зона" onclick="openFullscreenImage(this)">
+          <p>Беговые дорожки и профессиональные велотренажеры для эффективных аэробных тренировок, укрепления сердца и жиросжигания.</p>
+      </div>
+      <div class="column">
+          <h3>Единоборства и бокс</h3>
+          <img src="img/9.jpg" class="pic" alt="Бокс и борьба" onclick="openFullscreenImage(this)">
+          <p>Специализированная зона с грушами и татами. Поставим удар, разовьем реакцию, отработаем приемы борьбы и отлично снимем стресс.</p>
+      </div>
+    </div>
+
+    <div id="fullscreen-container" class="hidden" onclick="closeFullscreenImage()">
+      <span class="close-button">&times;</span>
+      <img src="" alt="Полноэкранное изображение" id="fullscreen-image">
+    </div>
+  </section>
+
+  <!-- Абонементы -->
+  <section id="pricing">
+      <h2 class="section-heading">Абонементы</h2>
+      <div class="column-container">
+          <div class="column price-card">
+              <h3>Старт (1 месяц)</h3>
+              <div class="price">2 900 ₽</div>
+              <ul class="price-features">
+                  <li>Безлимитный доступ в зал</li>
+                  <li>Вводный инструктаж с тренером</li>
+                  <li>Финская сауна в раздевалке</li>
+              </ul>
+              <button class="select-plan-btn" onclick="selectPlan('Абонемент Старт (1 месяц)')">Выбрать тариф</button>
+          </div>
+
+          <div class="column price-card featured">
+              <div class="badge">Хит продаж</div>
+              <h3>Оптимум (6 месяцев)</h3>
+              <div class="price">13 500 ₽</div>
+              <ul class="price-features">
+                  <li>Безлимитный доступ 24/7</li>
+                  <li>3 персональные тренировки</li>
+                  <li>Заморозка карты на 30 дней</li>
+                  <li>Групповые программы включены</li>
+              </ul>
+              <button class="select-plan-btn" onclick="selectPlan('Абонемент Оптимум (6 месяцев)')">Выбрать тариф</button>
+          </div>
+
+          <div class="column price-card">
+              <h3>Безлимит (12 месяцев)</h3>
+              <div class="price">22 000 ₽</div>
+              <ul class="price-features">
+                  <li>Безлимитный доступ 24/7</li>
+                  <li>5 персональных тренировок</li>
+                  <li>Заморозка карты на 60 дней</li>
+                  <li>Гостевой визит для друга</li>
+              </ul>
+              <button class="select-plan-btn" onclick="selectPlan('Абонемент Безлимит (12 месяцев)')">Выбрать тариф</button>
+          </div>
+      </div>
+  </section>
+
+  <!-- Форма записи -->
+  <section id="section3">
+    <h2 class="section-heading">Записаться на тренировку</h2>
+    <form class="obratnuj-zvonok" id="contactForm" autocomplete="off">
+        <div class="form-zvonok"> 
+          <div>
+            <label>Имя <span>*</span></label>
+            <input type="text" id="userName" placeholder="Введите ваше имя" required>
+          </div>
+          <div>
+            <label>Номер телефона <span>*</span></label>
+            <input type="tel" id="userPhone" placeholder="+7 (999) 000-00-00" required>
+          </div>
+          <div>
+            <label>Тариф или направление</label>
+            <input type="text" id="userMessage" placeholder="Хочу на бесплатную пробную тренировку">
+          </div>
+          <div>
+            <label>Проверка: сколько будет <span id="captchaTask">4 + 5</span>? <span>*</span></label>
+            <input type="number" id="userCaptcha" placeholder="Введите ответ числом" required>
+          </div>
+          <input class="bot-send-mail" type="submit" value="Отправить заявку">
+          <div id="formStatus" class="form-status"></div>
+        </div>
+    </form>
+  </section>
+
+  <button id="scrollToTopButton" title="Наверх">&#8593; Вверх</button>
+
+  <footer>
+    <p class="footer-info">г. Санкт-Петербург, ул. Спортивная, д. 15 | Ежедневно 24/7 | Тел: +7 (812) 555-35-35</p>
+    <div class="social-icons">
+      <a href="https://telegram.org" class="social-icon" target="_blank">Telegram</a>
+      <a href="https://vk.com" class="social-icon" target="_blank">ВКонтакте</a>
+      <a href="https://youtube.com" class="social-icon" target="_blank">YouTube</a>
+    </div>
+  </footer>
+
+</body>
+</html>
