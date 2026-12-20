@@ -1,5 +1,5 @@
 // --- НАСТРОЙКИ TELEGRAM БОТА ---
-const BOT_TOKEN = '9213542368:AAEE1H2U4fJe6jPs3lQdSd350sKx2A1Cmhs';
+const BOT_TOKEN = '9213542368:AAEE1H2U4fJe6jPs3lQdSd35OsKx2A1Cmhs';
 const CHAT_ID = '1393195968';
 
 // --- СЛАЙДЕР С ТОЧКАМИ И АВТОПРОКРУТКОЙ ---
